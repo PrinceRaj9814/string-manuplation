@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>String Manuplation</title>
+</head>
+<body>
+
+  <script>
+    let sentence = prompt("Enter a sentence:");
+    let wordCount = sentence.split(" ").length;
+    alert(`Total words: ${wordCount}`);
+
+    let word = prompt("Enter the word to be replaced:");
+    let new_word = prompt("Enter the new word:");
+    let replacedString = sentence.replace(word, new_word);
+    alert(`Sentence with replaced word: "${replacedString}"`);
+
+    let subsString = prompt("Enter the substring to be checked:");
+    let output = sentence.includes(subsString);
+    alert(output);
+  </script>
+</body>
+</html>
